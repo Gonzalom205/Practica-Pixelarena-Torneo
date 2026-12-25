@@ -1,0 +1,17 @@
+C:\Users\gonza\Desktop\Practica Pixelarena Torneo\Practica Pixelarena Torneo\PixelArena\PixelArena\bin\Debug\net10.0\PixelArena.exe
+C:\Users\gonza\Desktop\Practica Pixelarena Torneo\Practica Pixelarena Torneo\PixelArena\PixelArena\bin\Debug\net10.0\PixelArena.deps.json
+C:\Users\gonza\Desktop\Practica Pixelarena Torneo\Practica Pixelarena Torneo\PixelArena\PixelArena\bin\Debug\net10.0\PixelArena.runtimeconfig.json
+C:\Users\gonza\Desktop\Practica Pixelarena Torneo\Practica Pixelarena Torneo\PixelArena\PixelArena\bin\Debug\net10.0\PixelArena.runtimeconfig.dev.json
+C:\Users\gonza\Desktop\Practica Pixelarena Torneo\Practica Pixelarena Torneo\PixelArena\PixelArena\bin\Debug\net10.0\PixelArena.dll
+C:\Users\gonza\Desktop\Practica Pixelarena Torneo\Practica Pixelarena Torneo\PixelArena\PixelArena\bin\Debug\net10.0\PixelArena.pdb
+C:\Users\gonza\Desktop\Practica Pixelarena Torneo\Practica Pixelarena Torneo\PixelArena\PixelArena\obj\Debug\net10.0\PixelArena.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gonza\Desktop\Practica Pixelarena Torneo\Practica Pixelarena Torneo\PixelArena\PixelArena\obj\Debug\net10.0\PixelArena.AssemblyInfoInputs.cache
+C:\Users\gonza\Desktop\Practica Pixelarena Torneo\Practica Pixelarena Torneo\PixelArena\PixelArena\obj\Debug\net10.0\PixelArena.AssemblyInfo.cs
+C:\Users\gonza\Desktop\Practica Pixelarena Torneo\Practica Pixelarena Torneo\PixelArena\PixelArena\obj\Debug\net10.0\PixelArena.csproj.CoreCompileInputs.cache
+C:\Users\gonza\Desktop\Practica Pixelarena Torneo\Practica Pixelarena Torneo\PixelArena\PixelArena\obj\Debug\net10.0\PixelArena.sourcelink.json
+C:\Users\gonza\Desktop\Practica Pixelarena Torneo\Practica Pixelarena Torneo\PixelArena\PixelArena\obj\Debug\net10.0\PixelArena.dll
+C:\Users\gonza\Desktop\Practica Pixelarena Torneo\Practica Pixelarena Torneo\PixelArena\PixelArena\obj\Debug\net10.0\refint\PixelArena.dll
+C:\Users\gonza\Desktop\Practica Pixelarena Torneo\Practica Pixelarena Torneo\PixelArena\PixelArena\obj\Debug\net10.0\PixelArena.pdb
+C:\Users\gonza\Desktop\Practica Pixelarena Torneo\Practica Pixelarena Torneo\PixelArena\PixelArena\obj\Debug\net10.0\PixelArena.genruntimeconfig.cache
+C:\Users\gonza\Desktop\Practica Pixelarena Torneo\Practica Pixelarena Torneo\PixelArena\PixelArena\obj\Debug\net10.0\ref\PixelArena.dll
+C:\Users\gonza\Desktop\Practica Pixelarena Torneo\Practica Pixelarena Torneo\PixelArena\PixelArena\obj\Debug\net10.0\PixelArena.csproj.Up2Date
