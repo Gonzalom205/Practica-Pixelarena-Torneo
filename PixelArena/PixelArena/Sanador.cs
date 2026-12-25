@@ -11,7 +11,8 @@ namespace PixelArena
         public Sanador(string nombre) : base(nombre)
         {
             Console.WriteLine("Nace un sanador!");
-            vida = 130;
+            vidaMaxima = 130;
+            Vida = 130;
             ataque = 10;
             pociones = 3;
             defensa = 3;

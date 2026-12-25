@@ -12,7 +12,8 @@ namespace PixelArena
         public Arquero(string nombre) : base(nombre)
         {
             Console.WriteLine("Nace un arquero!");
-            vida = 90;
+            vidaMaxima = 80;
+            Vida = 90;
             ataque = 20;
             flechas = FLECHAS_MAX;
             defensa = 1;

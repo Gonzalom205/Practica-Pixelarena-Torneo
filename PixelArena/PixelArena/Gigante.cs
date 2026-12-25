@@ -10,7 +10,8 @@ namespace PixelArena
         public Gigante(string nombre) : base(nombre)
         {
             Console.WriteLine("Nace un gigante!");
-            vida = 140;
+            vidaMaxima = 140;
+            Vida = 140;
             ataque = 10;
             defensa = 10;
         }

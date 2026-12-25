@@ -12,7 +12,8 @@ namespace PixelArena
         public Mago(string nombre) : base(nombre)
         {
             Console.WriteLine("Nace un mago!");
-            vida = 70;
+            vidaMaxima = 70;
+            Vida = 70;
             ataque = 35;
             mana = 2;
             defensa = 0;

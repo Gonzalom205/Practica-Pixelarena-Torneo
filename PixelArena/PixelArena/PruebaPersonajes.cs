@@ -5,7 +5,7 @@
         static void Main(string[] args)
         {
             Mago personaje1 = new Mago("Merlín el Sabio");
-            Arquero personaje2 = new Arquero();
+            Guerrero personaje2 = new Guerrero();
             personaje1.MostrarFicha();
             personaje2.MostrarFicha();
             personaje1.Atacar(personaje2);
@@ -13,11 +13,12 @@
             personaje1.MostrarFicha();
             personaje2.MostrarFicha();
             personaje1.Meditar();
-            personaje2.Recargar();
             personaje1.MostrarFicha();
             personaje2.MostrarFicha();
             Console.WriteLine(personaje1.ContadorPersonajes);
             Console.WriteLine(personaje2.ContadorPersonajes);
+            Console.WriteLine(personaje1.ToString());
+            Console.WriteLine(personaje2.ToString());
 
         }
     }

@@ -6,13 +6,14 @@ namespace PixelArena
 {
     internal class Guerrero : Personaje
     {
-        // Daño medio, vida media, defensa media
+        // Daño medio, vida media, defensa media, puede hacer criticos con el doble de daño
         public Guerrero(string nombre) : base(nombre)
         {
             Console.WriteLine("Nace un guerrero!");
-            vida = 100;
-            ataque = 25;
-            defensa = 3;
+            vidaMaxima = 100;
+            Vida = 100;
+            ataque = 20;
+            defensa = 2;
         }
         public Guerrero() : this("Guerrero sin nombre")
         {
