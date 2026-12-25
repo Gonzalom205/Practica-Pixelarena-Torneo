@@ -4,10 +4,14 @@
     {
         static void Main(string[] args)
         {
-            Personaje personaje1 = new Personaje("Alberto el Fuerte", 5, 3, 2);
-            Personaje personaje2 = new Personaje("Pablo el Grande", 7, 1, 1);
-            personaje1.Atacar();
-            personaje2.Atacar();
+            Mago personaje1 = new Mago("Merlin el Sabio");
+            Arquero personaje2 = new Arquero("Arthur el Tirador");
+            personaje1.MostrarFicha();
+            personaje2.MostrarFicha();
+            personaje1.Atacar(personaje2);
+            personaje2.Atacar(personaje1);
+            personaje1.MostrarFicha();
+            personaje2.MostrarFicha();
         }
     }
 }

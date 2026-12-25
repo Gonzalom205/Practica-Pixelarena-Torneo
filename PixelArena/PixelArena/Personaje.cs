@@ -30,12 +30,12 @@ namespace PixelArena
             get { return defensa; }
             set { defensa = value; }
         }
-        public Personaje(string nombre, int vida, int ataque, int defensa)
+        public Personaje(string nombre)
         {
             this.nombre = nombre;
-            this.vida = vida;
-            this.ataque = ataque;
-            this.defensa = defensa;
+            vida = 100;
+            ataque = 20;
+            defensa = 5;
         }
         public void MostrarFicha()
         {
@@ -44,9 +44,13 @@ namespace PixelArena
             Console.WriteLine($"Ataque: {ataque}");
             Console.WriteLine($"Defensa: {defensa}");
         }
-        public void Atacar()
+        public virtual bool Atacar(Personaje enemigo)
         {
-            Console.WriteLine($"{nombre} ataca!");
+            bool ataqueRealizado = true;
+            int danyo = Ataque - enemigo.Defensa;
+            enemigo.Vida -= danyo;
+            Console.WriteLine($"{nombre} ha atacado a {enemigo.Nombre} por {danyo} de daño!");
+            return ataqueRealizado;
         }
 
     }
