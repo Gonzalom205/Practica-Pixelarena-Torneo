@@ -7,9 +7,10 @@ namespace PixelArena
     internal class Personaje
     {
         protected string nombre;
-        protected int vida;
-        protected int ataque;
-        protected int defensa;
+        protected int vida = 100;
+        protected int ataque = 20;
+        protected int defensa = 5;
+        static int contadorPersonajes = 0;
         public string Nombre
         {
             get { return nombre; }
@@ -30,14 +31,23 @@ namespace PixelArena
             get { return defensa; }
             set { defensa = value; }
         }
+        public int ContadorPersonajes
+        {
+            get { return contadorPersonajes; }
+            set { contadorPersonajes = value; }
+
+        }
         public Personaje(string nombre)
         {
+            ContadorPersonajes++;
+            Console.WriteLine("Nace un personaje!");
             this.nombre = nombre;
-            vida = 100;
-            ataque = 20;
-            defensa = 5;
         }
-        public void MostrarFicha()
+        public Personaje() : this("Personaje sin nombre")
+        {
+
+        }
+        public virtual void MostrarFicha()
         {
             Console.WriteLine($"Nombre: {nombre}");
             Console.WriteLine($"Vida: {vida}");

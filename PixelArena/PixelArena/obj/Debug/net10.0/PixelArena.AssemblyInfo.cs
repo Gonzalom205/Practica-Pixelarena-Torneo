@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PixelArena")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bc8199aa4f69094752b5c59326cd0eb9fff87f3c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7f10ec3043f75421694106dda0292abbecd65efc")]
 [assembly: System.Reflection.AssemblyProductAttribute("PixelArena")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PixelArena")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

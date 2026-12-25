@@ -10,15 +10,24 @@ namespace PixelArena
         int pociones;
         public Sanador(string nombre) : base(nombre)
         {
-            this.nombre = nombre;
+            Console.WriteLine("Nace un sanador!");
             vida = 130;
             ataque = 10;
             pociones = 3;
             defensa = 3;
         }
+        public Sanador() : this("Sanador sin nombre")
+        {
+
+        }
         public override bool Atacar(Personaje enemigo)
         {
             return base.Atacar(enemigo);
+        }
+        public override void MostrarFicha()
+        {
+            base.MostrarFicha();
+            Console.WriteLine($"Pociones: {pociones}");
         }
     }
 }

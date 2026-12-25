@@ -7,10 +7,6 @@
       "RelativeMoniker": "D:0:0:{73DC083E-8818-62B3-6849-6B7F16107808}|PixelArena\\PixelArena.csproj|solutionrelative:pixelarena\\pruebapersonajes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{73DC083E-8818-62B3-6849-6B7F16107808}|PixelArena\\PixelArena.csproj|c:\\users\\gonza\\desktop\\practica pixelarena torneo\\practica pixelarena torneo\\pixelarena\\pixelarena\\mago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{73DC083E-8818-62B3-6849-6B7F16107808}|PixelArena\\PixelArena.csproj|solutionrelative:pixelarena\\mago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{73DC083E-8818-62B3-6849-6B7F16107808}|PixelArena\\PixelArena.csproj|c:\\users\\gonza\\desktop\\practica pixelarena torneo\\practica pixelarena torneo\\pixelarena\\pixelarena\\personaje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{73DC083E-8818-62B3-6849-6B7F16107808}|PixelArena\\PixelArena.csproj|solutionrelative:pixelarena\\personaje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -19,16 +15,20 @@
       "RelativeMoniker": "D:0:0:{73DC083E-8818-62B3-6849-6B7F16107808}|PixelArena\\PixelArena.csproj|solutionrelative:pixelarena\\guerrero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{73DC083E-8818-62B3-6849-6B7F16107808}|PixelArena\\PixelArena.csproj|c:\\users\\gonza\\desktop\\practica pixelarena torneo\\practica pixelarena torneo\\pixelarena\\pixelarena\\mago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73DC083E-8818-62B3-6849-6B7F16107808}|PixelArena\\PixelArena.csproj|solutionrelative:pixelarena\\mago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{73DC083E-8818-62B3-6849-6B7F16107808}|PixelArena\\PixelArena.csproj|c:\\users\\gonza\\desktop\\practica pixelarena torneo\\practica pixelarena torneo\\pixelarena\\pixelarena\\sanador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{73DC083E-8818-62B3-6849-6B7F16107808}|PixelArena\\PixelArena.csproj|solutionrelative:pixelarena\\sanador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{73DC083E-8818-62B3-6849-6B7F16107808}|PixelArena\\PixelArena.csproj|c:\\users\\gonza\\desktop\\practica pixelarena torneo\\practica pixelarena torneo\\pixelarena\\pixelarena\\arquero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{73DC083E-8818-62B3-6849-6B7F16107808}|PixelArena\\PixelArena.csproj|solutionrelative:pixelarena\\arquero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{73DC083E-8818-62B3-6849-6B7F16107808}|PixelArena\\PixelArena.csproj|c:\\users\\gonza\\desktop\\practica pixelarena torneo\\practica pixelarena torneo\\pixelarena\\pixelarena\\gigante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{73DC083E-8818-62B3-6849-6B7F16107808}|PixelArena\\PixelArena.csproj|solutionrelative:pixelarena\\gigante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73DC083E-8818-62B3-6849-6B7F16107808}|PixelArena\\PixelArena.csproj|c:\\users\\gonza\\desktop\\practica pixelarena torneo\\practica pixelarena torneo\\pixelarena\\pixelarena\\arquero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73DC083E-8818-62B3-6849-6B7F16107808}|PixelArena\\PixelArena.csproj|solutionrelative:pixelarena\\arquero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -42,13 +42,13 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 5,
               "Title": "Gigante.cs",
               "DocumentMoniker": "C:\\Users\\gonza\\Desktop\\Practica Pixelarena Torneo\\Practica Pixelarena Torneo\\PixelArena\\PixelArena\\Gigante.cs",
               "RelativeDocumentMoniker": "PixelArena\\Gigante.cs",
               "ToolTip": "C:\\Users\\gonza\\Desktop\\Practica Pixelarena Torneo\\Practica Pixelarena Torneo\\PixelArena\\PixelArena\\Gigante.cs",
               "RelativeToolTip": "PixelArena\\Gigante.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-25T14:33:06.756Z",
               "EditorCaption": "",
@@ -56,13 +56,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "Arquero.cs",
               "DocumentMoniker": "C:\\Users\\gonza\\Desktop\\Practica Pixelarena Torneo\\Practica Pixelarena Torneo\\PixelArena\\PixelArena\\Arquero.cs",
               "RelativeDocumentMoniker": "PixelArena\\Arquero.cs",
               "ToolTip": "C:\\Users\\gonza\\Desktop\\Practica Pixelarena Torneo\\Practica Pixelarena Torneo\\PixelArena\\PixelArena\\Arquero.cs",
               "RelativeToolTip": "PixelArena\\Arquero.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAA3wCMAAAAjAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAIwA0AAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-25T14:32:42.347Z",
               "EditorCaption": "",
@@ -76,7 +76,7 @@
               "RelativeDocumentMoniker": "PixelArena\\Sanador.cs",
               "ToolTip": "C:\\Users\\gonza\\Desktop\\Practica Pixelarena Torneo\\Practica Pixelarena Torneo\\PixelArena\\PixelArena\\Sanador.cs",
               "RelativeToolTip": "PixelArena\\Sanador.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAHAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-25T14:32:12.789Z",
               "EditorCaption": "",
@@ -84,13 +84,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "Mago.cs",
               "DocumentMoniker": "C:\\Users\\gonza\\Desktop\\Practica Pixelarena Torneo\\Practica Pixelarena Torneo\\PixelArena\\PixelArena\\Mago.cs",
               "RelativeDocumentMoniker": "PixelArena\\Mago.cs",
               "ToolTip": "C:\\Users\\gonza\\Desktop\\Practica Pixelarena Torneo\\Practica Pixelarena Torneo\\PixelArena\\PixelArena\\Mago.cs",
               "RelativeToolTip": "PixelArena\\Mago.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBkAAAAQAAAAAAAAAA==",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAYwA0AAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-25T14:31:51.241Z",
               "EditorCaption": "",
@@ -98,13 +98,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "Guerrero.cs",
               "DocumentMoniker": "C:\\Users\\gonza\\Desktop\\Practica Pixelarena Torneo\\Practica Pixelarena Torneo\\PixelArena\\PixelArena\\Guerrero.cs",
               "RelativeDocumentMoniker": "PixelArena\\Guerrero.cs",
               "ToolTip": "C:\\Users\\gonza\\Desktop\\Practica Pixelarena Torneo\\Practica Pixelarena Torneo\\PixelArena\\PixelArena\\Guerrero.cs",
               "RelativeToolTip": "PixelArena\\Guerrero.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAYwAsAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-25T14:31:29.705Z",
               "EditorCaption": "",
@@ -112,13 +112,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "Personaje.cs",
               "DocumentMoniker": "C:\\Users\\gonza\\Desktop\\Practica Pixelarena Torneo\\Practica Pixelarena Torneo\\PixelArena\\PixelArena\\Personaje.cs",
               "RelativeDocumentMoniker": "PixelArena\\Personaje.cs",
               "ToolTip": "C:\\Users\\gonza\\Desktop\\Practica Pixelarena Torneo\\Practica Pixelarena Torneo\\PixelArena\\PixelArena\\Personaje.cs",
               "RelativeToolTip": "PixelArena\\Personaje.cs",
-              "ViewState": "AgIAABsAAAAAAAAAAAAwwDMAAABbAAAAAAAAAA==",
+              "ViewState": "AgIAABYAAAAAAAAAAAAwwCsAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-25T14:15:47.402Z",
               "EditorCaption": "",
@@ -132,7 +132,7 @@
               "RelativeDocumentMoniker": "PixelArena\\PruebaPersonajes.cs",
               "ToolTip": "C:\\Users\\gonza\\Desktop\\Practica Pixelarena Torneo\\Practica Pixelarena Torneo\\PixelArena\\PixelArena\\PruebaPersonajes.cs",
               "RelativeToolTip": "PixelArena\\PruebaPersonajes.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAmAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-25T14:15:29.36Z",
               "EditorCaption": "",

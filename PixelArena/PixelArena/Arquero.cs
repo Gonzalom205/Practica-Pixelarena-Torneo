@@ -11,11 +11,15 @@ namespace PixelArena
         int flechas;
         public Arquero(string nombre) : base(nombre)
         {
-            this.nombre = nombre;
+            Console.WriteLine("Nace un arquero!");
             vida = 90;
             ataque = 20;
-            flechas = 5;
+            flechas = FLECHAS_MAX;
             defensa = 1;
+        }
+        public Arquero() : this("Arquero sin nombre")
+        {
+
         }
         public override bool Atacar(Personaje enemigo)
         {
@@ -23,6 +27,7 @@ namespace PixelArena
             if (flechas > 0)
             {
                 ataqueRealizado = base.Atacar(enemigo);
+                flechas--;
             }
             else
             {
@@ -32,8 +37,13 @@ namespace PixelArena
         }
         public void Recargar()
         {
-            Console.WriteLine($"{nombre} ha recargado su carcaj! (+{FLECHAS_MAX} flechas)");
-            flechas += FLECHAS_MAX;
+            Console.WriteLine($"{nombre} ha recargado su carcaj! (+{FLECHAS_MAX - flechas} flecha/s)");
+            flechas = FLECHAS_MAX;
+        }
+        public override void MostrarFicha()
+        {
+            base.MostrarFicha();
+            Console.WriteLine($"Flechas: {flechas}/{FLECHAS_MAX}");
         }
     }
 }

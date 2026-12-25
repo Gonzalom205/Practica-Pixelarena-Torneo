@@ -11,11 +11,15 @@ namespace PixelArena
         int mana;
         public Mago(string nombre) : base(nombre)
         {
-            this.nombre = nombre;
+            Console.WriteLine("Nace un mago!");
             vida = 70;
             ataque = 35;
             mana = 2;
             defensa = 0;
+        }
+        public Mago() : this("Mago sin nombre")
+        {
+
         }
         public override bool Atacar(Personaje enemigo)
         {
@@ -27,14 +31,19 @@ namespace PixelArena
             }
             else
             {
-                Console.WriteLine($"{nombre} no tiene mana para atacar!");
+                Console.WriteLine($"{nombre} no tiene maná para atacar!");
             }
             return ataqueRealizado;
         }
         public void Meditar()
         {
-            Console.WriteLine($"{nombre} se ha puesto a meditar y ha ganado {GANANCIA_MANA} de mana! ");
+            Console.WriteLine($"{nombre} se ha puesto a meditar y ha ganado {GANANCIA_MANA} de maná! ");
             mana += GANANCIA_MANA;
+        }
+        public override void MostrarFicha()
+        {
+            base.MostrarFicha();
+            Console.WriteLine($"Maná: {mana}");
         }
     }
 }

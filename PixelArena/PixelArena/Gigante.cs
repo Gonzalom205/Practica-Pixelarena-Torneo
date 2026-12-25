@@ -9,14 +9,22 @@ namespace PixelArena
         // Mucha defensa, mucha vida, poco ataque
         public Gigante(string nombre) : base(nombre)
         {
-            this.nombre = nombre;
+            Console.WriteLine("Nace un gigante!");
             vida = 140;
             ataque = 10;
             defensa = 10;
         }
+        public Gigante() : this("Gigante sin nombre")
+        {
+
+        }
         public override bool Atacar(Personaje enemigo)
         {
             return base.Atacar(enemigo);
+        }
+        public override void MostrarFicha()
+        {
+            base.MostrarFicha();
         }
     }
 }
